@@ -86,4 +86,4 @@ The following results are in `FlatGraphs.Appendix`. Write $M(n,d)$ for the maxim
 
 The paper credits Chuandong Xu with initiating and coordinating the research. Its contribution statement attributes the mathematical discoveries, proofs, manuscript and Lean formalization to GPT 6.3 Astra. Chuandong Xu does not claim personal credit for the discoveries or proofs.
 
-The package contains the certificate sources and dependency pins. Lean, Mathlib and their upstream packages are obtained separately and retain [their own licenses](ProofGuide.md#upstream-software). No license for the certificate sources is specified here.
+The package contains the certificate sources and dependency pins. Lean, Mathlib and their upstream packages are obtained separately and retain [their own licenses](ProofGuide.md#upstream-software). The Lean certificate sources are licensed under the [Apache License 2.0](LICENSE) (`Apache-2.0`).
